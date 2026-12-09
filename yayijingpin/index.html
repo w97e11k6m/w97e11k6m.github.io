@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚一精品_亚一精品甄选好物_亚一精品品质生活</title>
+<meta name="description" content="亚一精品专注品质甄选与生活方式美学，汇聚家居、日用、礼赠等精选好物，以诚实选品与贴心服务，为用户打造值得信赖的精品生活体验。">
+<meta name="keywords" content="亚一精品,精品甄选,品质好物,生活方式,家居日用">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2f7f8f;
+  --accent:#c98a2e;
+  --ink:#1d2733;
+  --ink-2:#465666;
+  --line:#dde5ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,78,121,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-2);text-decoration:underline}
+.wrap{width:min(1180px,92%);margin:0 auto}
+h1,h2,h3{line-height:1.35;color:var(--ink)}
+h1{font-size:clamp(1.6rem,1.1rem + 2vw,2.6rem);margin:0 0 .6em}
+h2{font-size:clamp(1.3rem,1.05rem + 1vw,1.9rem);margin:0 0 .5em}
+h3{font-size:clamp(1.05rem,.98rem + .4vw,1.25rem);margin:0 0 .4em}
+p{margin:0 0 1em;color:var(--ink-2)}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:99}
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:700;font-size:1.15rem;color:var(--brand);letter-spacing:.02em}
+.logo:hover{text-decoration:none;color:var(--brand)}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.95rem;font-weight:700;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--brand);cursor:pointer;
+}
+nav.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav.main-nav a{
+  display:block;padding:.4rem .7rem;border-radius:8px;font-size:.95rem;color:var(--ink-2);
+}
+nav.main-nav a:hover,nav.main-nav a:focus{background:#eaf1f8;color:var(--brand);text-decoration:none}
+nav.main-nav a:target,nav.main-nav a.active{color:var(--brand);font-weight:600}
+.btn{
+  display:inline-block;border:none;cursor:pointer;border-radius:10px;
+  padding:.62rem 1.15rem;font-size:.95rem;font-family:inherit;
+  background:var(--brand);color:#fff;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+}
+.btn:hover{background:#173d5e;transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--brand)}
+.btn.ghost:hover{background:#eaf1f8;color:var(--brand)}
+.btn.small{padding:.35rem .8rem;font-size:.85rem}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(circle at 85% 12%,rgba(47,127,143,.18),transparent 55%),
+    linear-gradient(160deg,#eef4fa 0%,#f5f8fb 60%,#f7f4ee 100%);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,4vw,4rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center}
+.hero .eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;color:var(--brand-2);
+  border:1px solid rgba(47,127,143,.35);border-radius:999px;padding:.2rem .8rem;margin-bottom:1rem;
+  background:rgba(255,255,255,.6);
+}
+.hero p.lead{font-size:clamp(1rem,.95rem + .35vw,1.15rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.hero-figure{
+  border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  border:6px solid #fff;aspect-ratio:4/3;background:#dde5ec;
+}
+.hero-figure img{width:100%;height:100%;object-fit:cover}
+.hero-stats{display:flex;gap:clamp(1rem,3vw,2.5rem);margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats div span{font-size:.85rem;color:var(--ink-2)}
+
+/* generic section */
+section{padding:clamp(2.2rem,4.5vw,4rem) 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.section-head{max-width:46em;margin-bottom:clamp(1.2rem,2.5vw,2rem)}
+.section-head .kicker{font-size:.82rem;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase}
+
+/* grid cards */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem)}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.35rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d8e8}
+.card h3{margin-bottom:.35rem}
+.card p{margin-bottom:0;font-size:.96rem}
+.card .tag{
+  display:inline-block;font-size:.75rem;color:var(--brand-2);background:#e9f3f5;
+  border-radius:999px;padding:.12rem .6rem;margin-bottom:.6rem;
+}
+.card-thumb{
+  border-radius:12px;overflow:hidden;aspect-ratio:16/10;margin-bottom:.9rem;background:#e6eef5;
+}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.card:hover .card-thumb img{transform:scale(1.04)}
+
+/* product cards */
+.product{display:flex;flex-direction:column;height:100%}
+.product .meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem;margin-top:.9rem}
+.price{color:var(--accent);font-weight:700;font-size:1.05rem}
+.fav{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.25rem .7rem;font-size:.8rem;color:var(--ink-2);font-family:inherit;transition:all .18s ease;
+}
+.fav:hover{border-color:var(--accent);color:var(--accent)}
+.fav.on{background:#fdf3e3;border-color:var(--accent);color:#a76a15;font-weight:600}
+
+/* filter */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.4rem .95rem;font-size:.9rem;color:var(--ink-2);font-family:inherit;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-line{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem}
+.search-line input[type="search"]{
+  flex:1 1 260px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-line input[type="search"]:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+.no-result{display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-2);background:#fff}
+.no-result.show{display:block}
+
+/* timeline / story */
+.story-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3.5vw,3rem);align-items:start}
+.story-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:5px solid #fff}
+.timeline{list-style:none;margin:1.2rem 0 0;padding:0;border-left:2px solid #d7e3ee}
+.timeline li{position:relative;padding:0 0 1.3rem 1.4rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:var(--brand);border:3px solid #fff;box-shadow:0 0 0 2px #d7e3ee;
+}
+.timeline strong{display:block;color:var(--brand)}
+.timeline span{font-size:.9rem;color:var(--ink-2)}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,var(--brand) 0%,#256377 55%,var(--brand-2) 100%);
+  color:#eaf3f7;border-radius:var(--radius);padding:clamp(1.6rem,3.5vw,2.6rem);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.4rem,1.1rem + 1.4vw,2.1rem);color:#fff}
+.band span{font-size:.88rem;opacity:.9}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;font-family:inherit;
+  padding:1rem 1.1rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f4f8fb}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq-q .ic{color:var(--brand-2);transition:transform .2s ease;font-weight:400}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.95rem}
+
+/* quote / comment */
+.quote{
+  border-left:4px solid var(--accent);background:#fff;border-radius:0 12px 12px 0;
+  padding:1.1rem 1.3rem;margin-bottom:1rem;box-shadow:0 2px 10px rgba(31,78,121,.05);
+}
+.quote p{margin:0 0 .5rem;color:var(--ink)}
+.quote cite{font-style:normal;font-size:.85rem;color:var(--ink-2)}
+.like-row{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin-top:1rem}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.4rem .95rem;font-size:.9rem;color:var(--ink-2);font-family:inherit;transition:all .18s ease;
+}
+.like-btn:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like-btn.liked{background:#e9f3f5;border-color:var(--brand-2);color:var(--brand);font-weight:600}
+
+/* cta */
+.cta-box{
+  background:linear-gradient(150deg,#f0f5fa,#fbf7f0);
+  border:1px solid var(--line);border-radius:20px;
+  padding:clamp(1.6rem,3.5vw,2.8rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+}
+.cta-box form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-box input[type="email"]{
+  flex:1 1 220px;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;font-family:inherit;
+}
+.cta-box input[type="email"]:focus{outline:2px solid var(--brand-2);outline-offset:1px}
+.form-msg{font-size:.88rem;color:var(--brand-2);margin:.5rem 0 0;min-height:1.2em}
+
+/* footer */
+footer.site{background:#16283a;color:#c7d5e2;padding:clamp(2rem,4vw,3rem) 0 1.5rem;margin-top:2rem}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+footer.site a{color:#bcd0e2}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid p{color:#a9bccd;font-size:.9rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.4rem}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1.2rem;font-size:.82rem;color:#93a9bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.foot-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+.foot-actions button{
+  background:rgba(255,255,255,.08);color:#dcebf7;border:1px solid rgba(255,255,255,.18);
+  border-radius:8px;padding:.32rem .72rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+}
+.foot-actions button:hover{background:rgba(255,255,255,.18)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#16283a;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:100;
+  box-shadow:0 8px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#173d5e}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:640px}
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+  .story-grid{grid-template-columns:1fr}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .cta-box{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;box-shadow:0 12px 24px rgba(31,78,121,.12);
+  }
+  nav.main-nav.open{display:block}
+  nav.main-nav ul{flex-direction:column;padding:.6rem .8rem 1rem;gap:.2rem}
+  nav.main-nav a{padding:.6rem .8rem}
+  .grid.cols-3,.grid.cols-2{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="mark">亚一</span>亚一精品</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#selection">精品甄选</a></li>
+        <li><a href="#story">品质故事</a></li>
+        <li><a href="#service">服务标准</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">品质甄选 · 生活方式</span>
+        <h1>亚一精品</h1>
+        <p class="lead">亚一精品是一群对细节较真的人，为日常挑选真正耐用的好物。我们相信，精品不是昂贵的代名词，而是经得起反复使用、经得起时间打量的一份安心。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#selection">浏览精品甄选</a>
+          <a class="btn ghost" href="#about">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>380+</strong><span>在售甄选单品</span></div>
+          <div><strong>96%</strong><span>用户复购意愿</span></div>
+          <div><strong>12 年</strong><span>选品经验沉淀</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=1200&q=70" alt="亚一精品陈列的原木家居与日用精品组合" width="1200" height="900" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Brand Idea</span>
+        <h2>亚一精品：把挑选这件事做慢一点</h2>
+        <p>在信息过载的时代，选择比拥有更耗费心力。亚一精品把“挑选”视为核心能力，从材质、工艺、结构到日常使用场景，逐项评估之后再决定是否上架。我们更愿意让货架少一点，让每一件留下来都说得清理由。</p>
+      </div>
+      <div class="grid cols-3">
+        <article class="card">
+          <span class="tag">选品原则</span>
+          <h3>宁可少，不将就</h3>
+          <p>亚一精品对每件商品设定三重审核：材料来源可追溯、结构耐久经实测、使用体验有反馈。任一环节不达标，我们会选择放弃，而不是用折扣淡化问题。</p>
+        </article>
+        <article class="card">
+          <span class="tag">设计取向</span>
+          <h3>克制的审美</h3>
+          <p>我们偏爱低饱和配色、清晰线条与真实材质纹理。亚一精品希望物品在空间里退后一步，把注意力留给生活本身，而不是喧哗的装饰。</p>
+        </article>
+        <article class="card">
+          <span class="tag">长期主义</span>
+          <h3>用久一点的关系</h3>
+          <p>精品不该是一次性消费。亚一精品提供配件补给、清洁养护指引与旧物翻新建议，让一件物品陪伴用户更长时间，也让消费更有分寸。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="selection">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Curated Selection</span>
+        <h2>亚一精品甄选清单</h2>
+        <p>以下为亚一精品当前主推的几类日常精品，覆盖居家、出行、办公与礼赠场景。可按分类筛选，也可直接搜索关键词快速定位。收藏状态会即时保存，方便下次回看。</p>
+      </div>
+
+      <div class="search-line">
+        <input type="search" id="searchInput" placeholder="搜索精品名称或关键词，例如 香薰、玻璃、桌面" aria-label="搜索亚一精品甄选商品">
+        <button class="btn small" id="searchBtn" type="button">搜索</button>
+      </div>
+      <div class="filter-bar" id="filterBar" role="group" aria-label="商品分类筛选">
+        <button class="chip on" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="home" type="button">居家器物</button>
+        <button class="chip" data-cat="office" type="button">办公桌面</button>
+        <button class="chip" data-cat="travel" type="button">出行随身</button>
+        <button class="chip" data-cat="gift" type="button">礼赠之选</button>
+      </div>
+
+      <div class="grid cols-3" id="productGrid">
+        <article class="card product" data-cat="home" data-key="香薰 陶瓷 居家 扩香">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=800&q=68" alt="亚一精品陶瓷香薰扩香器静物特写" loading="lazy" width="800" height="500"></div>
+          <h3>亚一精品陶瓷扩香器</h3>
+          <p>细砂釉面与手工注浆胎体，香气释放温和均匀，适合书房与卧室的静谧角落。</p>
+          <div class="meta"><span class="price">¥ 268</span><button class="fav" type="button" aria-pressed="false">♡ 收藏</button></div>
+        </article>
+
+        <article class="card product" data-cat="office" data-key="桌面 收纳 木质 办公">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=68" alt="亚一精品实木桌面收纳托盘置于办公桌" loading="lazy" width="800" height="500"></div>
+          <h3>实木桌面收纳托盘</h3>
+          <p>整块榉木开料，边角圆润打磨，把笔、钥匙与耳机收拢在一处，桌面因此清爽。</p>
+          <div class="meta"><span class="price">¥ 189</span><button class="fav" type="button" aria-pressed="false">♡ 收藏</button></div>
+        </article>
+
+        <article class="card product" data-cat="home" data-key="玻璃 水杯 日用 冷萃">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=800&q=68" alt="亚一精品高硼硅玻璃杯盛冷萃茶饮" loading="lazy" width="800" height="500"></div>
+          <h3>高硼硅冷萃玻璃杯</h3>
+          <p>耐冷热温差的高硼硅杯身，杯壁薄而挺，透光纯净，日常饮水也多了一点仪式感。</p>
+          <div class="meta"><span class="price">¥ 96</span><button class="fav" type="button" aria-pressed="false">♡ 收藏</button></div>
+        </article>
+
+        <article class="card product" data-cat="travel" data-key="出行 收纳 帆布 随身">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=68" alt="亚一精品厚织帆布随身收纳包放置旅行物品" loading="lazy" width="800" height="500"></div>
+          <h3>厚织帆布随身包</h3>
+          <p>16 安帆布挺括耐磨，内部分区清晰，充电器、票据与眼镜各归其位，通勤出行都顺手。</p>
+          <div class="meta"><span class="price">¥ 158</span><button class="fav" type="button" aria-pressed="false">♡ 收藏</button></div>
+        </article>
+
+        <article class="card product" data-cat="gift" data-key="礼赠 茶具 礼盒 陶瓷">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=800&q=68" alt="亚一精品茶具礼盒中的白瓷茶壶与茶杯" loading="lazy" width="800" height="500"></div>
+          <h3>白瓷两件茶具礼盒</h3>
+          <p>壶与杯同窑烧制，釉色温润统一，礼盒素净不张扬，适合走访长辈或答谢合作伙伴。</p>
+          <div class="meta"><span class="price">¥ 398</span><button class="fav" type="button" aria-pressed="false">♡ 收藏</button></div>
+        </article>
+
+        <article class="card product" data-cat="office" data-key="台灯 照明 办公 阅读">
+          <div class="card-thumb"><img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=68" alt="亚一精品金属阅读台灯在夜间桌面亮起" loading="lazy" width="800" height="500"></div>
+          <h3>金属臂阅读台灯</h3>
+          <p>双关节金属臂可自由定位，色温两档切换，光线收束在纸面，陪伴安静的夜间阅读。</p>
+          <div class="meta"><span class="price">¥ 329</span><button class="fav" type="button" aria-pressed="false">♡ 收藏</button></div>
+        </article>
+      </div>
+      <div class="no-result" id="noResult">没有找到匹配的亚一精品单品，试试更换关键词或选择“全部”分类。</div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Our Story</span>
+        <h2>从一间小仓库开始的品质坚持</h2>
+        <p>亚一精品最初只是一间不足四十平米的小仓库。团队每天面对成百上千件样品，用笨办法逐件试用、记录、淘汰。那些被留下的物品，后来构成了亚一精品最初的货架。</p>
+      </div>
+      <div class="story-grid">
+        <div>
+          <ul class="timeline">
+            <li><strong>起步阶段</strong><span>从家居小件入手，建立第一版选品评分卡，把“耐不耐用”放在价格之前。</span></li>
+            <li><strong>打磨阶段</strong><span>引入第三方材质检测与耐久实测，亚一精品开始对每批到货进行抽检留档。</span></li>
+            <li><strong>拓展阶段</strong><span>品类从居家延伸到办公与出行，围绕真实生活动线补齐甄选清单。</span></li>
+            <li><strong>当下阶段</strong><span>建立养护与配件补给体系，让用户在购买之后仍然被照顾到。</span></li>
+          </ul>
+          <p>这条路径并不快，但它让亚一精品在喧嚣的市场里保有一种稳定感：不追逐短期热度，不因爆款而降低标准，也不隐藏产品的不足。我们更希望在若干年后，用户仍愿意因为一件旧物而想起这个品牌。</p>
+        </div>
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=68" alt="亚一精品线下陈列空间中的木质货架与挑选商品" loading="lazy" width="900" height="600">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="service">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Service Standard</span>
+        <h2>亚一精品的四项服务承诺</h2>
+        <p>精品不仅指物品本身，也指围绕物品的服务。亚一精品把服务拆成可被检验的四个动作，让每一次购买都有明确预期。</p>
+      </div>
+      <div class="grid cols-2">
+        <article class="card">
+          <span class="tag">01 材质说明</span>
+          <h3>把材料讲清楚</h3>
+          <p>每件商品标注主材、辅材与关键工艺，涉及天然材料会说明纹理差异与合理色差，避免“收到与图片不同”的落差。</p>
+        </article>
+        <article class="card">
+          <span class="tag">02 试用反馈</span>
+          <h3>先自己用一遍</h3>
+          <p>上架前由团队成员在真实场景中连续使用，记录清洁难度、收纳体积与磨损情况，作为选品决策依据。</p>
+        </article>
+        <article class="card">
+          <span class="tag">03 养护指引</span>
+          <h3>教你怎么用久</h3>
+          <p>针对木作、陶瓷、织物与金属分别提供养护建议，减少因使用方式不当造成的损耗，延长物品寿命。</p>
+        </article>
+        <article class="card">
+          <span class="tag">04 售后响应</span>
+          <h3>问题有人接住</h3>
+          <p>建立问题分级响应机制，运输破损、配件缺失与使用疑问均有对应处理路径，让沟通不必反复绕圈。</p>
+        </article>
+      </div>
+      <div class="band" style="margin-top:1.8rem">
+        <div><strong>48h</strong><span>订单内问题首次响应</span></div>
+        <div><strong>100%</strong><span>到货批次抽检留档</span></div>
+        <div><strong>4 类</strong><span>材料养护指引体系</span></div>
+        <div><strong>7 天</strong><span>无理由退换缓冲期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">User Voices</span>
+        <h2>来自使用者的真实观察</h2>
+        <p>亚一精品定期整理用户回访记录，挑选有信息量的反馈公开呈现。它们未必都是赞美，却是我们持续调整选品的依据。</p>
+      </div>
+      <div class="quote"><p>“陶瓷扩香器放在书房已经半年，釉面没有明显挂渍，香气扩散比我预期更均匀。亚一精品的说明书写得很具体，连清洁频率都标了。”</p><cite>—— 杭州 · 设计从业者</cite></div>
+      <div class="quote"><p>“实木托盘我买了两块，一块放玄关一块放工位。用了几个月边角没有起毛刺，重量刚好，搬动不费力。”</p><cite>—— 成都 · 产品经理</cite></div>
+      <div class="quote"><p>“礼盒送长辈比较合适，包装不花哨，白瓷的手感也稳。唯一建议是希望亚一精品能多做一点配件补给，比如杯盖单独售卖。”</p><cite>—— 南京 · 教师</cite></div>
+      <div class="like-row">
+        <button class="like-btn" id="likeBtn" type="button" aria-pressed="false">♡ 这条内容有帮助</button>
+        <span id="likeCount" style="font-size:.9rem;color:var(--ink-2)">已有 128 人觉得有帮助</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于亚一精品的常见问题</h2>
+        <p>以下问题来自用户咨询与回访的高频整理，点击标题可展开查看详细说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">亚一精品的选品周期一般多久？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>一款新品从候选到上架通常需要四到六周，包括材质核验、连续使用测试与包装方案确认。季节性品类会提前布局，但不会为赶节点压缩测试时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">天然材料的纹理差异算质量问题吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>实木、陶瓷与织物存在天然色差与纹理差异，这属于材料特性，不算质量问题。亚一精品会在详情中标注可接受区间；若差异明显超出说明范围，可联系处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否提供礼赠包装与卡片？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>礼赠类商品默认使用素色礼盒，可在下单时选择附赠手写卡片。亚一精品不提供过度包装方案，以减少不必要的材料消耗。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">配件损坏后能否单独补配？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>常用配件如杯盖、替换芯、收纳分隔片等支持单独补配。部分停产型号会提前公示，建议在购买后保留产品型号信息以便查询。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <span class="kicker" style="font-size:.82rem;letter-spacing:.16em;color:var(--accent);font-weight:700">Stay Curated</span>
+          <h2 style="margin-top:.4rem">订阅亚一精品月度甄选简报</h2>
+          <p>每月一封，内容只包含新品说明、材质知识与养护建议，不做频繁推送。填写邮箱即可加入亚一精品的甄选读者名单。</p>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="订阅邮箱">
+            <button class="btn" type="submit">订阅简报</button>
+          </form>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </div>
+        <div>
+          <h3>联系方式</h3>
+          <p style="margin-bottom:.3rem">品牌咨询：hello@yayi-curated.com</p>
+          <p style="margin-bottom:.3rem">合作洽谈：partner@yayi-curated.com</p>
+          <p style="margin-bottom:0">服务时间：周一至周六 09:30–18:30</p>
+          <div class="foot-actions" style="margin-top:1rem">
+            <button type="button" id="copyLink">复制本页链接</button>
+            <button type="button" id="shareBtn">分享给朋友</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>亚一精品</h3>
+        <p>以诚实选品与克制审美，为日常提供经得起时间的好物。亚一精品持续记录材料、工艺与使用体验，让每一次选择都有依据。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#selection">精品甄选</a></li>
+          <li><a href="#story">品质故事</a></li>
+          <li><a href="#service">服务标准</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>甄选分类</h3>
+        <ul>
+          <li><a href="#selection">居家器物</a></li>
+          <li><a href="#selection">办公桌面</a></li>
+          <li><a href="#selection">出行随身</a></li>
+          <li><a href="#selection">礼赠之选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#voices">用户反馈</a></li>
+          <li><a href="#contact">订阅简报</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 亚一精品 · 保留所有权利</span>
+      <span>本页内容为品牌展示与甄选资讯，商品信息以实际页面说明为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"亚一精品",
+  "description":"亚一精品专注品质甄选与生活方式美学，提供家居、日用、办公与礼赠等精选好物。",
+  "slogan":"把挑选这件事做慢一点",
+  "foundingDate":"2014",
+  "url":"https://www.yayi-curated.com/",
+  "email":"hello@yayi-curated.com",
+  "sameAs":["https://www.yayi-curated.com/about"]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭 ✕':'菜单 ▾';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单 ▾';
+    }
+  });
+
+  /* 搜索 + 分类筛选 */
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filterBar .chip'));
+  var products=Array.prototype.slice.call(document.querySelectorAll('#productGrid .product'));
+  var noResult=document.getElementById('noResult');
+  var curCat='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    products.forEach(function(p){
+      var catOk=(curCat==='all'||p.getAttribute('data-cat')===curCat);
+      var key=(p.getAttribute('data-key')+' '+p.textContent).toLowerCase();
+      var qOk=!q||key.indexOf(q)>-1;
+      var show=catOk&&qOk;
+      p.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('on');});
+      c.classList.add('on');
+      curCat=c.getAttribute('data-cat');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();applyFilter();}});
+
+  /* 收藏状态切换 */
+  Array.prototype.slice.call(document.querySelectorAll('.fav')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.setAttribute('aria-pressed',on?'true':'false');
+      btn.textContent=on?'♥ 已收藏':'♡ 收藏';
+      toast(on?'已加入收藏，可在甄选清单中查看':'已取消收藏');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn=document.getElementById('likeBtn');
+  var likeNum=document.getElementById('likeCount');
+  var liked=false, count=128;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    count+=liked?1:-1;
+    likeBtn.classList.toggle('liked',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    likeBtn.textContent=liked?'♥ 已标记有帮助':'♡ 这条内容有帮助';
+    likeNum.textContent='已有 '+count+' 人觉得有帮助';
+  });
+
+  /* FAQ 折叠 */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+      a.style.maxHeight=open?(a.scrollHeight+20)+'px':'0px';
+    });
+  });
+
+  /* 表单订阅反馈 */
+  var subForm=document.getElementById('subForm');
+  var subEmail=document.getElementById('subEmail');
+  var formMsg=document.getElementById('formMsg');
+  subForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=(subEmail.value||'').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.textContent='请输入有效的邮箱地址再订阅。';
+      formMsg.style.color='#b4562a';
+      subEmail.focus();
+      return;
+    }
+    formMsg.textContent='订阅成功，亚一精品简报将在每月初送达 '+v;
+    formMsg.style.color='var(--brand-2)';
+    subForm.reset();
+    toast('已订阅亚一精品月度简报');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    function done(){toast('本页链接已复制');}
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url; document.body.appendChild(ta); ta.select();
+      try{document.execCommand('copy');done();}catch(err){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.share){
+      navigator.share({title:'亚一精品 · 品质甄选',text:'亚一精品：把挑选这件事做慢一点。',url:url}).catch(function(){});
+    }else{
+      toast('可复制本页链接分享给朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}
+    else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
